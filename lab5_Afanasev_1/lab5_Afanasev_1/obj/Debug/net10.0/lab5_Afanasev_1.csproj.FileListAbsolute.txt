@@ -1,0 +1,14 @@
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\bin\Debug\net10.0\lab5_Afanasev_1.exe
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\bin\Debug\net10.0\lab5_Afanasev_1.deps.json
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\bin\Debug\net10.0\lab5_Afanasev_1.runtimeconfig.json
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\bin\Debug\net10.0\lab5_Afanasev_1.dll
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\bin\Debug\net10.0\lab5_Afanasev_1.pdb
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\obj\Debug\net10.0\lab5_Afanasev_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\obj\Debug\net10.0\lab5_Afanasev_1.AssemblyInfoInputs.cache
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\obj\Debug\net10.0\lab5_Afanasev_1.AssemblyInfo.cs
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\obj\Debug\net10.0\lab5_Afanasev_1.csproj.CoreCompileInputs.cache
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\obj\Debug\net10.0\lab5_Afanasev_1.dll
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\obj\Debug\net10.0\refint\lab5_Afanasev_1.dll
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\obj\Debug\net10.0\lab5_Afanasev_1.pdb
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\obj\Debug\net10.0\lab5_Afanasev_1.genruntimeconfig.cache
+C:\Users\Home\source\repos\lab5_Afanasev_1\lab5_Afanasev_1\obj\Debug\net10.0\ref\lab5_Afanasev_1.dll

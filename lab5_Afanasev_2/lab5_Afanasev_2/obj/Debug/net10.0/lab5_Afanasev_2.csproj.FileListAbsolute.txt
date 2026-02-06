@@ -1,0 +1,14 @@
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\obj\Debug\net10.0\lab5_Afanasev_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\obj\Debug\net10.0\lab5_Afanasev_2.AssemblyInfoInputs.cache
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\obj\Debug\net10.0\lab5_Afanasev_2.AssemblyInfo.cs
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\obj\Debug\net10.0\lab5_Afanasev_2.csproj.CoreCompileInputs.cache
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\bin\Debug\net10.0\lab5_Afanasev_2.exe
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\bin\Debug\net10.0\lab5_Afanasev_2.deps.json
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\bin\Debug\net10.0\lab5_Afanasev_2.runtimeconfig.json
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\bin\Debug\net10.0\lab5_Afanasev_2.dll
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\bin\Debug\net10.0\lab5_Afanasev_2.pdb
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\obj\Debug\net10.0\lab5_Afanasev_2.dll
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\obj\Debug\net10.0\refint\lab5_Afanasev_2.dll
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\obj\Debug\net10.0\lab5_Afanasev_2.pdb
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\obj\Debug\net10.0\lab5_Afanasev_2.genruntimeconfig.cache
+C:\Users\Home\source\repos\lab5_Afanasev_2\lab5_Afanasev_2\obj\Debug\net10.0\ref\lab5_Afanasev_2.dll
